@@ -8,8 +8,6 @@ DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,ollama.ai
 DOMAIN-SUFFIX,civitai.com
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,perplexity.ai
@@ -17,6 +15,47 @@ DOMAIN-SUFFIX,mistral.ai
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,gemini.google.com
+
+# === Claude / Anthropic：网页、登录、API、Artifacts 与 MCP 内容 ===
+# 核对日期：2026-10-21；官方网络说明：
+# https://code.claude.com/docs/en/desktop#network-access-requirements
+# https://code.claude.com/docs/en/network-config#network-access-requirements
+# 这些是域名路由，不绑定 Lisa/Seattle；最终出口由各设备 AI 组选择。
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+
+# Claude 网页共享验证端点：hCaptcha 使用动态子域，不能只列 js/api。
+# https://docs.hcaptcha.com/#content-security-policy-settings
+# 注意：其他网站使用相同 hCaptcha 域名时，也会跟随 AI 组。
+DOMAIN-SUFFIX,hcaptcha.com
+
+# Claude 网页支付/账单及风险信号：本机实见 m.stripe.com/m.stripe.network；
+# 其余为 Stripe 官方列出的常见结账、支付组件和资源端点。
+# https://docs.stripe.com/ips#stripe-domains
+# 共享端点同样会影响其他网站的 Stripe 组件，不代表这些域名只属于 Claude。
+DOMAIN,api.stripe.com
+DOMAIN,billing.stripe.com
+DOMAIN,checkout.stripe.com
+DOMAIN,hooks.stripe.com
+DOMAIN,m.stripe.com
+DOMAIN,m.stripe.network
+DOMAIN,q.stripe.com
+DOMAIN,pay.stripe.com
+DOMAIN,payments.stripe.com
+DOMAIN,merchant-ui-api.stripe.com
+DOMAIN,a.stripecdn.com
+DOMAIN,b.stripecdn.com
+DOMAIN,c.stripecdn.com
+DOMAIN,f.stripecdn.com
+# js.stripe.com 已在下方 OpenAI/共享服务段中收录，避免重复。
+
+# 官方列出的可选运行日志/错误报告，仅精确匹配该接收端，不扩大到整个 Datadog。
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,browser-intake-us5-datadoghq.com
 
 # === OpenAI / ChatGPT ===
 # 官方网络域名清单（核对日期: 2026-09-25）:
