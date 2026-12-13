@@ -16,6 +16,48 @@ DOMAIN,generativelanguage.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,gemini.google.com
 
+# === Gemini CLI / Code Assist ===
+# https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,serviceusage.googleapis.com
+DOMAIN,cloudresourcemanager.googleapis.com
+# Google 登录端点也供其他 Google 服务使用。
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+
+# === Google Antigravity / agy ===
+# https://antigravity.google/docs/enterprise/
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,antigravity.google.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,aiplatform.us.rep.googleapis.com
+DOMAIN,aiplatform.eu.rep.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,us-discoveryengine.googleapis.com
+DOMAIN,eu-discoveryengine.googleapis.com
+DOMAIN,discoveryengine.mtls.googleapis.com
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+# === Meta Muse ===
+# https://ai.meta.com/muse/ — 网页、登录、API、独立 VM 与语音。
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,api.meta.ai
+DOMAIN,hatch-api.meta.ai
+DOMAIN,auth.meta.com
+DOMAIN,accounts.meta.com
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,edge-metaclaw-http.c10r.facebook.com
+DOMAIN,shortwave.facebook.com
+
 # === Claude / Anthropic：网页、登录、API、Artifacts 与 MCP 内容 ===
 # 核对日期：2026-10-21；官方网络说明：
 # https://code.claude.com/docs/en/desktop#network-access-requirements
@@ -27,6 +69,7 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,clau.de
 
 # Claude 网页共享验证端点：hCaptcha 使用动态子域，不能只列 js/api。
 # https://docs.hcaptcha.com/#content-security-policy-settings
@@ -75,6 +118,7 @@ DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN,cdn.workos.com
 DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
 DOMAIN,setup.workos.com
 DOMAIN,images.workoscdn.com
 DOMAIN,workos.imgix.net
