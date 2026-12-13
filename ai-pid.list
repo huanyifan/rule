@@ -1,4 +1,4 @@
-# AI process matching for Mihomo (Windows executable names and paths).
+# AI process-name matching for Mihomo (Windows executable names).
 # Reference as a classical text rule provider. Keep the target group and any LAN exceptions in the client profile.
 
 PROCESS-NAME,firefox.exe
@@ -9,9 +9,6 @@ PROCESS-NAME,codex.exe
 PROCESS-NAME,windsurf.exe
 PROCESS-NAME,opencode.exe
 PROCESS-NAME,opencode-desktop.exe
-PROCESS-PATH-WILDCARD,*\OpenAI.Codex_*\app\resources\*.exe
-PROCESS-PATH-WILDCARD,*\Windsurf\*\language_server_windows_x64.exe
-PROCESS-PATH-WILDCARD,*\Antigravity\*\language_server_windows_x64.exe
 PROCESS-NAME,claude.exe
 PROCESS-NAME,muse.exe
 PROCESS-NAME,gemini.exe
