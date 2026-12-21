@@ -16,6 +16,10 @@ DOMAIN,generativelanguage.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,gemini.google.com
 
+# === T3 Code ===
+DOMAIN-SUFFIX,t3.codes
+DOMAIN-SUFFIX,t3coderelay.com
+
 # === Gemini CLI / Code Assist ===
 # https://docs.cloud.google.com/gemini/docs/codeassist/set-up-gemini
 DOMAIN,cloudaicompanion.googleapis.com
